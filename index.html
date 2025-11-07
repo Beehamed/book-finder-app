@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Finder - Caută Cărți</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <header>
+        <h1>📚 Book Finder 🔎</h1>
+        <p>Introdu un cuvânt cheie (titlu, autor sau subiect) pentru a găsi cărți.</p>
+    </header>
+
+    <main>
+        <section id="search-area">
+            <h2>Caută o Carte</h2>
+            
+            <form id="search-form">
+                
+                <label for="keyword">Cuvânt cheie:</label>
+                <input type="text" id="keyword" name="keyword" placeholder="Ex: Harry Potter, J.K. Rowling, Fantezie" required>
+                
+                <button type="submit" id="search-button">Căută</button>
+
+            </form>
+        </section>
+
+        <section id="results-area">
+            <h2>Rezultate Căutare</h2>
+            <div id="book-list">
+                <p>Niciun rezultat afișat încă. Începe o căutare!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Book Finder App</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
